@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TAREA CURSO NOTAS</title>
+    <link rel="stylesheet" href="./node_modules/bootstrap/dist/css/bootstrap.min.css">
+</head>
+
+<body class="bg-dark text-white text-center">
+
+    <h1>DEBER P2 VENEGAS</h1>
+    <hr>
+
+    <!-- INGRESO DE NOTAS -->
+    <div class="container col-md-3">
+
+        <div class="form-floating mb-3">
+            <input
+                type="number"
+                class="form-control"
+                id="txt_nota"
+                min="0"
+                max="10"
+                autofocus
+            />
+            <label for="txt_nota">INGRESE UNA NOTA</label>
+        </div>
+
+        <div class="d-grid gap-2">
+            <button type="button" id="btn_agregar" class="btn btn-success">
+                AGREGAR
+            </button>
+        </div>
+
+        <br>
+
+        <div class="d-grid gap-2">
+            <button type="button" id="btn_limpiar" class="btn btn-danger">
+                LIMPIAR
+            </button>
+        </div>
+    </div>
+
+    <div class="container mt-4 col-md-4">
+        <h3>LISTA DE NOTAS</h3>
+        <div id="lista_notas" class="list-group"></div>
+    </div>
+
+    <div class="container">
+        <div class="row text-center mt-5">
+
+            <div class="col-md-4">
+                <h3>APROBADOS</h3>
+                <h1 id="txt_aprobados">0</h1>
+            </div>
+
+            <div class="col-md-4">
+                <h3>REPROBADOS</h3>
+                <h1 id="txt_reprobados">0</h1>
+            </div>
+
+            <div class="col-md-4">
+                <h3>SUPLETORIO</h3>
+                <h1 id="txt_supletorio">0</h1>
+            </div>
+
+        </div>
+
+        <div class="row text-center mt-5">
+
+            <div class="col-md-6">
+                <h3>PROMEDIO DEL CURSO</h3>
+                <h1 id="txt_promedio">0</h1>
+            </div>
+
+            <div class="col-md-6">
+                <h3>ESTADO DEL CURSO</h3>
+                <h1 id="txt_estado_curso">_</h1>
+            </div>
+
+        </div>
+    </div>
+
+    <script src="./node_modules/bootstrap/dist/js/bootstrap.min.js"></script>
+    <script src="./public/js/notas.js"></script>
+</body>
+</html>
