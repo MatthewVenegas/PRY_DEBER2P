@@ -9,7 +9,7 @@ btn_agregar.addEventListener('click', function () {
     var nota = parseInt(txt_nota.value);
 
     if (txt_nota.value == '' || nota < 0 || nota > 10) {
-        console.log('Debe ingresar una nota válida');
+        console.log('Debe ingresar una nota entre 0 y 10');
         return;
     }
     notas.push(nota);
@@ -45,11 +45,11 @@ function mostrarNotas() {
 
 function calcularCurso() {
 
-    document.getElementById('txt_aprobados').textContent = aprobados;
-    document.getElementById('txt_reprobados').textContent = reprobados;
-    document.getElementById('txt_supletorio').textContent = supletorio;
-    document.getElementById('txt_promedio').textContent = promedio;
-    document.getElementById('txt_estado_curso').textContent = estado;
+    aprobados = document.getElementById('txt_aprobados').textContent;
+    reprobados = document.getElementById('txt_reprobados').textContent;
+    supletorio = document.getElementById('txt_supletorio').textContent;
+    promedio =  document.getElementById('txt_promedio').textContent;
+    estado= document.getElementById('txt_estado_curso').textContent;
 
     var aprobados = 0;
     var reprobados = 0;
@@ -84,11 +84,11 @@ function calcularCurso() {
         estado = 'CURSO REPROBADO';
     }
 
-    document.getElementById('txt_aprobados').textContent = aprobados;
-    document.getElementById('txt_reprobados').textContent = reprobados;
-    document.getElementById('txt_supletorio').textContent = supletorio;
-    document.getElementById('txt_promedio').textContent = promedio;
-    document.getElementById('txt_estado_curso').textContent = estado;
+    aprobados = document.getElementById('txt_aprobados').textContent;
+    reprobados = document.getElementById('txt_reprobados').textContent;
+    supletorio = document.getElementById('txt_supletorio').textContent;
+    promedio =  document.getElementById('txt_promedio').textContent;
+    estado= document.getElementById('txt_estado_curso').textContent;
 }
 
 mostrarNotas();
