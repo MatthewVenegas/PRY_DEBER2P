@@ -45,12 +45,6 @@ function mostrarNotas() {
 
 function calcularCurso() {
 
-    aprobados = document.getElementById('txt_aprobados').textContent;
-    reprobados = document.getElementById('txt_reprobados').textContent;
-    supletorio = document.getElementById('txt_supletorio').textContent;
-    promedio =  document.getElementById('txt_promedio').textContent;
-    estado= document.getElementById('txt_estado_curso').textContent;
-
     var aprobados = 0;
     var reprobados = 0;
     var supletorio = 0;
@@ -84,11 +78,13 @@ function calcularCurso() {
         estado = 'CURSO REPROBADO';
     }
 
-    aprobados = document.getElementById('txt_aprobados').textContent;
-    reprobados = document.getElementById('txt_reprobados').textContent;
-    supletorio = document.getElementById('txt_supletorio').textContent;
-    promedio =  document.getElementById('txt_promedio').textContent;
-    estado= document.getElementById('txt_estado_curso').textContent;
+    
+    document.getElementById('txt_aprobados').textContent = aprobados;
+    document.getElementById('txt_reprobados').textContent = reprobados;
+    document.getElementById('txt_supletorio').textContent = supletorio;
+    document.getElementById('txt_promedio').textContent = promedio;
+    document.getElementById('txt_estado_curso').textContent = estado;
 }
+
 
 mostrarNotas();
